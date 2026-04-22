@@ -1,0 +1,6 @@
+sentiment,win_rate,total_trades,mean_pnl,total_pnl,signal
+Extreme Fear,79.98,9369,93.90574141263743,879802.891295, Strong BUY signal
+Fear,88.58,26513,127.02155529653378,3367722.495577, Strong BUY signal
+Neutral,82.99,15870,68.23649866383113,1082913.233795, Strong BUY signal
+Greed,76.08,19359,69.17158018730306,1339092.620846, Strong BUY signal
+Extreme Greed,87.38,13701,46.23830118546091,633510.964542, Strong BUY signal
